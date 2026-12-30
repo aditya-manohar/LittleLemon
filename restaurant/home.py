@@ -1,8 +1,4 @@
-from django.http import JsonResponse
+from django.shortcuts import render
 
 def home(request):
-    return JsonResponse({
-        "project": "Little Lemon",
-        "menu": "/api/menu/",
-        "booking": "/api/booking/"
-    })
+    return render(request, 'restaurant/index.html')
